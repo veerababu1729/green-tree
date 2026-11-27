@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Local tools & deployment
+.netlify/
+node_modules/
+*.log
+
+# Environment files
+.env
+
+# Build output
+dist/
+build/

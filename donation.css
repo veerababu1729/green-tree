@@ -1,0 +1,314 @@
+/* Donation page — mobile first */
+
+/* ===== NAVBAR ===== */
+.heading1 {
+    text-align: center;
+    font-size: 1.125rem;
+    font-weight: bold;
+    letter-spacing: 0;
+    color: #354463;
+    margin: 1.25rem auto;
+    width: 7.875rem;
+}
+
+.heading1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ===== HERO (box1) — full background image ===== */
+.box1 {
+    background: #354463 url('assets/donation/annie-spratt-427340-unsplash.png') center center no-repeat;
+    background-size: cover;
+    padding: 2rem 1.25rem 3rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== "GIVE HOPE..." heading (mobile: stacked above form) ===== */
+.heading2 {
+    font-family: floodstd, serif;
+    font-size: 1.75rem;
+    font-weight: normal;
+    line-height: 1.15;
+    color: #FFFFFF;
+    text-align: center;
+    letter-spacing: 0.02em;
+    padding: 0.5rem 0 1.75rem;
+    margin: 0;
+    text-transform: uppercase;
+    order: -1;
+    /* appears above form on mobile */
+}
+
+/* ===== FORM CARD ===== */
+form {
+    background: #354463;
+    border-radius: 20px;
+    padding: 1.75rem 1.5rem;
+    margin: 0 0.75rem;
+}
+
+form h1 {
+    font-size: 1.375rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 0 0 1.25rem 0;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    font-size: 0.6875rem;
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    color: #FFFFFF;
+}
+
+/* Inputs & select */
+input,
+select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 0;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #C1F7D5;
+    outline: none;
+    font-size: 1rem;
+    font-weight: 300;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+}
+
+input::placeholder {
+    font-size: 1rem;
+    font-weight: 300;
+    color: #FFFFFF;
+    opacity: 0.3;
+}
+
+select option {
+    color: #354463;
+}
+
+/* ===== INLINE FIELD GROUPS ===== */
+
+/* First Name / Last Name side by side */
+.name-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+}
+
+/* City / State / Zip side by side */
+.city-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 0 0.75rem;
+}
+
+/* Expiration date + Security code */
+.payment-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 0 0.75rem;
+    align-items: end;
+}
+
+.exp-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 0.5rem;
+}
+
+/* ===== CONFIRM TEXT ===== */
+.desc {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 1.5rem 0 0;
+    text-align: left;
+}
+
+/* ===== FORM ACTIONS (button + Go back link) ===== */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.5rem;
+    gap: 1rem;
+}
+
+/* ===== PROCESS PAYMENT BUTTON ===== */
+form button {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 1rem 2rem;
+    background: #C1F7D5;
+    border: none;
+    border-radius: 100px;
+    outline: none;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #354463;
+    cursor: pointer;
+}
+
+/* ===== GO BACK LINK ===== */
+form a {
+    display: block;
+    text-decoration: underline;
+    font-size: 0.875rem;
+    font-weight: 300;
+    color: #C1F7D5;
+    text-align: left;
+}
+
+
+
+/* ===========================
+   TABLET  (48rem = 768px)
+   =========================== */
+@media (min-width: 48rem) {
+    .heading1 {
+        font-size: 1.375rem;
+        width: 10rem;
+        margin: 1.5rem auto;
+    }
+
+    .heading2 {
+        font-size: 3rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .mobile-break {
+        display: none;
+    }
+
+    .box1 {
+        padding: 3rem 4.5rem 4rem;
+    }
+
+    form {
+        padding: 2.5rem 3rem;
+        margin: 0;
+    }
+
+    form h1 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .desc {
+        font-size: 1.375rem;
+        margin-top: 2rem;
+    }
+
+    .form-actions {
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2.5rem;
+    }
+
+    /* Button: right side of form actions */
+    form button {
+        width: auto;
+        display: inline-block;
+        margin: 0;
+        padding: 1rem 2.25rem;
+        font-size: 1.125rem;
+    }
+
+    /* Go back link: left side of form actions */
+    form a {
+        margin: 0;
+        font-size: 0.875rem;
+    }
+}
+
+/* ===========================
+   DESKTOP  (64rem = 1024px)
+   =========================== */
+@media (min-width: 64rem) {
+
+    .heading1 {
+        font-size: 1.75rem;
+        width: 12.5rem;
+        margin: 1.5rem auto;
+    }
+
+    /* Full-page background covers entire box1 */
+    .box1 {
+        min-height: 100vh;
+        padding: 4rem 11%;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 4rem;
+    }
+
+    /* Form card: left side */
+    form {
+        flex: 0 0 54%;
+        max-width: 54%;
+        padding: 3.5rem 3rem;
+        position: relative;
+        border-radius: 24px;
+    }
+
+    form h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+
+    label {
+        font-size: 0.75rem;
+        margin-top: 1.25rem;
+    }
+
+    input,
+    select {
+        font-size: 1.125rem;
+        font-weight: 300;
+        color: #C1F7D5;
+        padding: 0.5rem 0 0.625rem;
+    }
+
+    input::placeholder {
+        font-size: 1.125rem;
+        color: #FFFFFF;
+        opacity: 0.25;
+    }
+
+    .desc {
+        font-size: 1.375rem;
+        width: 85%;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Button: slightly larger on desktop */
+    form button {
+        padding: 1rem 2.5rem;
+        font-size: 1.25rem;
+    }
+
+    /* Heading: right side, top-aligned with form card */
+    .heading2 {
+        order: 0;
+        flex: 1;
+        font-size: 4.5rem;
+        line-height: 1.1;
+        padding: 0;
+        text-align: left;
+    }
+
+
+}
