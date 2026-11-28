@@ -46,7 +46,7 @@ green-tree/
 
 ## Hosted
 
-[View live on Netlify](#) - link added after deployment
+[View live on Netlify](https://green-tree-bq0j.netlify.app/)
 
 ## Design Reference
 
