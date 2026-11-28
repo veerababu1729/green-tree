@@ -23,6 +23,69 @@ body {
   text-decoration: none;
 }
 
+/* Header / Navbar (shared across Home & About Us) */
+
+header {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 2rem;
+  background: #FFFFFF;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 0 0 1.25rem 0;
+}
+
+.heading1 p {
+  font-size: 1.125rem;
+  font-weight: bold;
+  color: #354463;
+  width: 7.5rem;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.list1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: auto 0;
+}
+
+.list1 a {
+  display: block;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: -0.01rem;
+  color: #354463;
+}
+
+.donatebutton {
+  width: 100%;
+}
+
+.donatebutton form {
+  margin: 0;
+}
+
+.donatebutton button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 100px;
+  border: none;
+  outline: none;
+  background: #C1F7D5;
+  color: #354463;
+  font-size: 1.125rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
 /* Newsletter section */
 
 .box8 {
@@ -152,9 +215,50 @@ body {
   margin: 4rem 0 0 0;
 }
 
-/* Tablet - newsletter and footer */
+/* Tablet - header, newsletter and footer */
 
 @media (min-width: 48rem) {
+
+  header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.125rem 3rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 0;
+  }
+
+  .heading1 p {
+    width: 10rem;
+    font-size: 1.375rem;
+    line-height: 1.15;
+  }
+
+  .list1 {
+    flex-direction: row;
+    gap: 2.5rem;
+    margin: 0;
+  }
+
+  .list1 a {
+    display: inline-block;
+  }
+
+  .donatebutton {
+    width: auto;
+  }
+
+  .donatebutton button {
+    width: 10rem;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
 
   .box8 {
     padding: 3.5rem 4rem;
@@ -236,9 +340,44 @@ body {
 
 }
 
-/* Desktop - newsletter and footer */
+/* Desktop - header, newsletter and footer */
 
 @media (min-width: 64rem) {
+
+  header {
+    padding: 2.25rem 11%;
+    gap: 3.5rem;
+  }
+
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 0;
+    flex: 1;
+  }
+
+  .heading1 p {
+    width: 10rem;
+    font-size: 1.375rem;
+    line-height: 1.2;
+  }
+
+  .list1 {
+    gap: 4rem;
+  }
+
+  .list1 a {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .donatebutton button {
+    width: 10rem;
+    padding: 0.75rem 1rem;
+    font-size: 1.125rem;
+  }
 
   .box8 {
     padding: 4rem 11%;
@@ -263,8 +402,7 @@ body {
     width: 100%;
     min-width: 0;
     border-radius: 25px;
-    padding: 0 clamp(0.875rem, 1.25vw, 1.25rem);
-    height: 3rem;
+    padding: 0.875rem clamp(0.875rem, 1.25vw, 1.25rem);
     margin: auto 0;
     font-size: clamp(0.875rem, 1vw, 1rem);
   }
@@ -272,9 +410,8 @@ body {
   .box8 form button {
     grid-column: auto;
     margin: auto 0;
-    padding: 0.5rem clamp(1.25rem, 2vw, 2.25rem);
+    padding: 0.875rem clamp(1.25rem, 2vw, 2.25rem);
     border-radius: 25px;
-    height: 3rem;
     font-size: clamp(0.9375rem, 1.1vw, 1.125rem);
   }
 
