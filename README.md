@@ -4,9 +4,9 @@ A responsive, mobile-first nonprofit website for The Green Trees Initiative, foc
 
 ## Pages
 
-- `index.html` — Home page
-- `about.html` — About Us page
-- `donation.html` — Donation page
+- `index.html` - Home page
+- `about.html` About Us page
+- `donation.html` - Donation page
 
 ## Tech Stack
 
@@ -46,7 +46,7 @@ green-tree/
 
 ## Hosted
 
-[View live on Netlify](#) — link added after deployment
+[View live on Netlify](#) - link added after deployment
 
 ## Design Reference
 
