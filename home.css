@@ -63,16 +63,18 @@ header {
 .box1 {
   background: url('assets/home/annie-spratt-135307-unsplash-mobile.png');
   background-size: cover;
-  position: relative;
   min-height: 37.5rem;
+  padding: 2rem 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
 }
 
 .box1 h1 {
   margin: 0;
-  position: absolute;
-  top: 2rem;
-  left: 2rem;
   width: 11.25rem;
+  max-width: 100%;
   text-align: left;
   font-family: floodstd;
   font-size: 2.75rem;
@@ -81,14 +83,14 @@ header {
   color: #FFFFFF;
 }
 
-/* Issue card overlaying hero */
+/* Issue card inside hero */
 
 .box2 {
-  position: absolute;
-  margin: 2rem;
-  bottom: 0;
+  position: relative;
+  margin: 0;
   background-color: #FFFFFF;
-  padding: 2.5rem 1rem 1.5rem 1rem;
+  padding: 2.5rem 6% 1.5rem 6%;
+  overflow-wrap: break-word;
 }
 
 .box2 h2 {
@@ -96,6 +98,7 @@ header {
   background-color: #354463;
   padding: 0.625rem;
   width: 9.875rem;
+  max-width: 90%;
   position: absolute;
   top: -1.25rem;
   left: 0;
@@ -118,7 +121,7 @@ header {
 
 .box2 a {
   display: block;
-  margin: 2rem 1rem 0 1rem;
+  margin: 2rem 0 0 0;
   text-align: center;
   font-size: 0.875rem;
   font-weight: normal;
