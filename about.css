@@ -1,9 +1,8 @@
-/* ============================================================
+/* 
    about.css  —  Mobile-first (base) → tablet (48rem) → desktop (64rem)
-   Shared header, newsletter, and footer live in styles.css.
-   ============================================================ */
+   Shared header, newsletter, and footer live in styles.css.*/
 
-/* ---- HERO ---- */
+/* ---- HERO SECTION ---- */
 
 .ab-hero {
   position: relative;
