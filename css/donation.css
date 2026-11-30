@@ -18,7 +18,7 @@
 
 /* ===== HERO (box1) — full background image ===== */
 .box1 {
-    background: #354463 url('assets/donation/annie-spratt-427340-unsplash.png') center center no-repeat;
+    background: #354463 url('../assets/donation/annie-spratt-427340-unsplash.png') center center no-repeat;
     background-size: cover;
     padding: 2rem 1.25rem 3rem;
     display: flex;

@@ -6,7 +6,7 @@
 
 .ab-hero {
   position: relative;
-  background: url('assets/about-us/annie-spratt-427340-unsplash-mobile.png') center top no-repeat;
+  background: url('../assets/about-us/annie-spratt-427340-unsplash-mobile.png') center top no-repeat;
   background-size: cover;
   min-height: 37.5rem;
   padding: 2rem 8%;
@@ -183,7 +183,7 @@
 /* ---- OUR IMPACT ---- */
 
 .ab-impact {
-  background: #354463 url('assets/about-us/stats-mobile-image.png') center center no-repeat;
+  background: #354463 url('../assets/about-us/stats-mobile-image.png') center center no-repeat;
   background-size: cover;
   padding: 3rem 2rem;
 }
@@ -379,7 +379,7 @@
   /* Hero */
 
   .ab-hero {
-    background: url('assets/about-us/annie-spratt-427339-unsplash-tab.png') center top no-repeat;
+    background: url('../assets/about-us/annie-spratt-427339-unsplash-tab.png') center top no-repeat;
     background-size: cover;
     flex-direction: column;
     align-items: flex-start;
@@ -497,7 +497,7 @@
   /* Impact */
 
   .ab-impact {
-    background: #354463 url('assets/about-us/stats-image.png') center center no-repeat;
+    background: #354463 url('../assets/about-us/stats-image.png') center center no-repeat;
     background-size: cover;
     padding: 4rem 3rem;
   }
@@ -581,7 +581,7 @@
   /* Hero */
 
   .ab-hero {
-    background: url('assets/about-us/annie-spratt-427339-unsplash.png') center top no-repeat;
+    background: url('../assets/about-us/annie-spratt-427339-unsplash.png') center top no-repeat;
     background-size: cover;
     flex-direction: row;
     align-items: flex-end;

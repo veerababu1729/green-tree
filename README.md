@@ -22,10 +22,11 @@ green-tree/
 ├── index.html
 ├── about.html
 ├── donation.html
-├── styles.css         (shared base reset, @font-face, newsletter .box8, footer .box9)
-├── home.css           (layout and responsive rules for home page)
-├── about.css          (layout and responsive rules for about us page)
-├── donation.css       (layout and responsive rules for donation page)
+├── css/
+│   ├── styles.css     (shared base reset, @font-face, header, newsletter .box8, footer .box9)
+│   ├── home.css       (layout and responsive rules for home page)
+│   ├── about.css      (layout and responsive rules for about us page)
+│   └── donation.css   (layout and responsive rules for donation page)
 ├── assets/
 │   ├── home/          (images and icons used on home page)
 │   ├── about-us/      (images and icons used on about us page)

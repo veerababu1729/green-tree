@@ -3,7 +3,7 @@
 /* Hero section */
 
 .box1 {
-  background: url('assets/home/annie-spratt-135307-unsplash-mobile.png');
+  background: url('../assets/home/annie-spratt-135307-unsplash-mobile.png');
   background-size: cover;
   min-height: 37.5rem;
   padding: 2rem 8%;
@@ -203,7 +203,7 @@
 
 .box5 {
   padding: 4rem 2rem 2rem 2rem;
-  background: url('assets/home/did-you-know-background-mobile.png') center top no-repeat;
+  background: url('../assets/home/did-you-know-background-mobile.png') center top no-repeat;
   background-size: cover;
 }
 
@@ -451,7 +451,7 @@
   /* Hero - tablet */
 
   .box1 {
-    background: url('assets/home/annie-spratt-135307-unsplash-tab.png') center top no-repeat;
+    background: url('../assets/home/annie-spratt-135307-unsplash-tab.png') center top no-repeat;
     background-size: cover;
     display: flex;
     flex-direction: column;
@@ -558,7 +558,7 @@
   /* Stats - tablet */
 
   .box5 {
-    background: url('assets/home/did-you-know-background.png') left bottom no-repeat;
+    background: url('../assets/home/did-you-know-background.png') left bottom no-repeat;
     background-size: cover;
     padding: 4rem 3rem;
     display: grid;
@@ -763,7 +763,7 @@
   /* Hero - desktop */
 
   .box1 {
-    background: url('assets/home/annie-spratt-135307-unsplash.png') center top no-repeat;
+    background: url('../assets/home/annie-spratt-135307-unsplash.png') center top no-repeat;
     background-size: cover;
     display: flex;
     flex-direction: row-reverse;
@@ -903,7 +903,7 @@
   /* Stats - desktop */
 
   .box5 {
-    background: transparent url('assets/home/did-you-know-background.png') left bottom no-repeat padding-box;
+    background: transparent url('../assets/home/did-you-know-background.png') left bottom no-repeat padding-box;
     background-size: cover;
     display: grid;
     grid-template-columns: 1fr 1.15fr;
