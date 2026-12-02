@@ -2,7 +2,7 @@
 
 /* Hero section */
 
-.box1 {
+.hero-section {
   background: url('../assets/home/annie-spratt-135307-unsplash-mobile.png');
   background-size: cover;
   min-height: 37.5rem;
@@ -13,7 +13,7 @@
   gap: 3rem;
 }
 
-.box1 h1 {
+.hero-section h1 {
   margin: 0;
   width: 11.25rem;
   max-width: 100%;
@@ -27,7 +27,7 @@
 
 /* Issue card inside hero */
 
-.box2 {
+.hero-issue-card {
   position: relative;
   margin: 0;
   background-color: #FFFFFF;
@@ -35,7 +35,7 @@
   overflow-wrap: break-word;
 }
 
-.box2 h2 {
+.hero-issue-card h2 {
   margin: 0 auto;
   background-color: #354463;
   padding: 0.625rem;
@@ -52,7 +52,7 @@
   color: #FFFFFF;
 }
 
-.box2 p {
+.hero-issue-card p {
   margin: 0;
   text-align: center;
   font-size: 1.375rem;
@@ -61,7 +61,7 @@
   color: #354463;
 }
 
-.box2 a {
+.hero-issue-card a {
   display: block;
   margin: 2rem 0 0 0;
   text-align: center;
@@ -73,11 +73,11 @@
 
 /* Take action section */
 
-.box3 {
+.take-action-section {
   background: #C1F7D5;
 }
 
-.box3 h3 {
+.take-action-section h3 {
   background: #354463;
   width: 10rem;
   margin: 0 auto;
@@ -91,7 +91,7 @@
   top: -1.25rem;
 }
 
-.grid1 {
+.take-action-grid {
   padding: 2rem 2rem 4rem 2rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -99,7 +99,7 @@
   gap: 1.75rem;
 }
 
-.grid1 h2 {
+.take-action-grid h2 {
   margin: 0;
   text-align: left;
   font-size: 1.125rem;
@@ -108,7 +108,7 @@
   color: #354463;
 }
 
-.grid1 p {
+.take-action-grid p {
   margin: 0;
   text-align: left;
   font-size: 0.875rem;
@@ -119,12 +119,12 @@
 
 /* what we do - Programs section */
 
-.box4 {
+.what-we-do-section {
   padding: 2rem;
   background: #354463;
 }
 
-.box4 h3 {
+.what-we-do-section h3 {
   background: #FFFFFF;
   width: 10rem;
   padding: 0.625rem;
@@ -136,7 +136,7 @@
   color: #354463;
 }
 
-.box4 h2 {
+.what-we-do-section h2 {
   text-align: center;
   font-size: 1.375rem;
   font-weight: bold;
@@ -145,18 +145,18 @@
   margin-bottom: 4.375rem;
 }
 
-.grid2 {
+.programs-grid {
   display: grid;
   grid-template-rows: 1fr 1fr 1fr;
   gap: 4rem;
 }
 
-.grid2 div {
+.programs-grid div {
   background: #FFFFFF;
   padding: 2rem 2.1875rem;
 }
 
-.grid2 div img {
+.programs-grid div img {
   display: block;
   width: 100%;
   height: auto;
@@ -165,7 +165,7 @@
   margin: -3.875rem 0 1.5rem 0;
 }
 
-.grid2 div h2 {
+.programs-grid div h2 {
   margin: 0;
   text-align: center;
   font-size: 1.125rem;
@@ -174,7 +174,7 @@
   color: #354463;
 }
 
-.grid2 div p {
+.programs-grid div p {
   text-align: center;
   font-size: 0.875rem;
   font-weight: 300;
@@ -183,7 +183,7 @@
   margin: 1.25rem 0 0 0;
 }
 
-.grid2 div button {
+.programs-grid div button {
   border: none;
   outline: none;
   border-radius: 20px;
@@ -201,13 +201,13 @@
 
 /* did you know Stats section */
 
-.box5 {
+.climate-stats-section {
   padding: 4rem 2rem 2rem 2rem;
   background: url('../assets/home/did-you-know-background-mobile.png') center top no-repeat;
   background-size: cover;
 }
 
-.box5 h1 {
+.climate-stats-section h1 {
   text-align: left;
   font-family: floodstd;
   font-size: 2.75rem;
@@ -218,7 +218,7 @@
   padding-right: 0.625rem;
 }
 
-.box5 button {
+.climate-stats-section button {
   border: none;
   outline: none;
   border-radius: 20px;
@@ -232,7 +232,7 @@
   cursor: pointer;
 }
 
-.box5 h3 {
+.climate-stats-section h3 {
   text-align: center;
   font-size: 0.875rem;
   font-weight: normal;
@@ -246,13 +246,13 @@
   bottom: -0.9375rem;
 }
 
-.grid3 {
+.stats-cards-grid {
   display: grid;
   grid-template-rows: 1fr 1fr 1fr 1fr;
   gap: 1rem;
 }
 
-.grid3 div {
+.stats-cards-grid div {
   background: #FFFFFF;
   padding: 2rem;
   display: grid;
@@ -261,7 +261,7 @@
   padding-right: 1rem;
 }
 
-.grid3 div h2 {
+.stats-cards-grid div h2 {
   margin: 0;
   text-align: left;
   font-size: 1.375rem;
@@ -270,7 +270,7 @@
   color: #354463;
 }
 
-.grid3 div div {
+.stats-cards-grid div div {
   background: #C1F7D5;
   width: 32px;
   height: 32px;
@@ -281,21 +281,21 @@
   align-items: center;
 }
 
-.grid3 div div:last-child {
+.stats-cards-grid div div:last-child {
   margin-top: 0.5rem;
 }
 
-.twitter {
+.social-icon-twitter {
   width: 16px;
   height: 13px;
 }
 
-.facebook {
+.social-icon-facebook {
   width: 8px;
   height: 16px;
 }
 
-.grid3 div p {
+.stats-cards-grid div p {
   font-size: 0.875rem;
   color: #354463;
   margin: 0;
@@ -303,11 +303,11 @@
 
 /* Stories section */
 
-.box6 {
+.stories-section {
   padding: 2rem;
 }
 
-.box6 h3 {
+.stories-section h3 {
   background: #354463;
   padding: 0.625rem;
   width: 10rem;
@@ -321,19 +321,19 @@
   color: #FFFFFF;
 }
 
-.box6 img {
+.stories-section img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.box6 div {
+.stories-section div {
   background: #354463;
   padding: 2rem;
   margin: 1.875rem 0 0 0;
 }
 
-.box6 div h2 {
+.stories-section div h2 {
   text-align: center;
   font-size: 1.375rem;
   font-weight: bold;
@@ -342,7 +342,7 @@
   margin: 0;
 }
 
-.box6 div p {
+.stories-section div p {
   text-align: center;
   font-size: 0.6875rem;
   font-weight: normal;
@@ -351,7 +351,7 @@
   margin: 2rem 0 0 0;
 }
 
-.box6 button {
+.stories-section button {
   width: 9.75rem;
   border: none;
   border-radius: 20px;
@@ -368,12 +368,12 @@
 
 /* Events section - mobile only */
 
-.box7 {
+.events-mobile-section {
   padding: 2rem;
   background: #354463;
 }
 
-.box7 h1 {
+.events-mobile-section h1 {
   text-align: center;
   font-family: floodstd;
   font-size: 2.75rem;
@@ -382,7 +382,7 @@
   color: #FFFFFF;
 }
 
-.box7 h3 {
+.events-mobile-section h3 {
   background: #FFFFFF;
   padding: 0.625rem;
   width: 10rem;
@@ -396,13 +396,13 @@
   bottom: -0.9375rem;
 }
 
-.box7 img {
+.events-mobile-section img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.box7 h2 {
+.events-mobile-section h2 {
   text-align: center;
   font-size: 1.375rem;
   font-weight: bold;
@@ -411,14 +411,14 @@
   margin: 2rem 0;
 }
 
-.box7 p {
+.events-mobile-section p {
   font-size: 0.875rem;
   color: #FFFFFF;
   text-align: center;
   margin: 0;
 }
 
-.box7 button {
+.events-mobile-section button {
   font-size: 1.125rem;
   font-weight: bold;
   letter-spacing: 0;
@@ -434,13 +434,13 @@
   cursor: pointer;
 }
 
-.box7 .button1 {
+.events-mobile-section .event-read-more-button {
   margin-bottom: 1.75rem;
 }
 
 /* Events desktop section - hidden on mobile */
 
-.box10 {
+.events-desktop-section {
   display: none;
 }
 
@@ -450,7 +450,7 @@
 
   /* Hero - tablet */
 
-  .box1 {
+  .hero-section {
     background: url('../assets/home/annie-spratt-135307-unsplash-tab.png') center top no-repeat;
     background-size: cover;
     display: flex;
@@ -461,56 +461,56 @@
     padding: 2.5rem 3rem 4rem 3rem;
   }
 
-  .box1 h1 {
+  .hero-section h1 {
     position: static;
     width: 14rem;
     font-size: 3rem;
   }
 
-  .box2 {
+  .hero-issue-card {
     position: relative;
     bottom: auto;
     margin: 0;
     padding: 3.5rem 3.5rem 3rem 3.5rem;
   }
 
-  .box2 h2 {
+  .hero-issue-card h2 {
     left: 3.5rem;
     right: auto;
     margin: 0;
   }
 
-  .box2 p {
+  .hero-issue-card p {
     text-align: left;
     font-size: 2.25rem;
     line-height: 1.25;
   }
 
-  .box2 a {
+  .hero-issue-card a {
     text-align: left;
     margin: 2rem 0 0 0;
   }
 
-  .box4 {
+  .what-we-do-section {
     padding: 3rem;
   }
 
-  .box4 h3 {
+  .what-we-do-section h3 {
     margin: 0;
   }
 
-  .box4 h2 {
+  .what-we-do-section h2 {
     text-align: left;
     font-size: 1.75rem;
     margin-bottom: 4.5rem;
   }
 
-  .grid2 {
+  .programs-grid {
     grid-template-rows: auto;
     gap: 3.5rem;
   }
 
-  .grid2 div {
+  .programs-grid div {
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 2.5rem;
@@ -519,7 +519,7 @@
     align-items: start;
   }
 
-  .grid2 div img {
+  .programs-grid div img {
     position: static;
     width: 100%;
     height: auto;
@@ -530,7 +530,7 @@
     grid-row: 1 / 3;
   }
 
-  .grid2 div h2 {
+  .programs-grid div h2 {
     grid-column: 2;
     grid-row: 1;
     margin: 0;
@@ -538,7 +538,7 @@
     font-size: 1.375rem;
   }
 
-  .grid2 div p {
+  .programs-grid div p {
     grid-column: 2;
     grid-row: 2 / 4;
     margin: 0.75rem 0 0 0;
@@ -547,7 +547,7 @@
     line-height: 1.5;
   }
 
-  .grid2 div button {
+  .programs-grid div button {
     grid-column: 1;
     grid-row: 3;
     justify-self: end;
@@ -557,7 +557,7 @@
 
   /* Stats - tablet */
 
-  .box5 {
+  .climate-stats-section {
     background: url('../assets/home/did-you-know-background.png') left bottom no-repeat;
     background-size: cover;
     padding: 4rem 3rem;
@@ -568,7 +568,7 @@
     align-items: start;
   }
 
-  .box5 h1 {
+  .climate-stats-section h1 {
     grid-column: 1;
     grid-row: 1 / 3;
     font-size: 2.75rem;
@@ -576,7 +576,7 @@
     padding-right: 0;
   }
 
-  .box5 button {
+  .climate-stats-section button {
     grid-column: 1;
     grid-row: 3;
     justify-self: start;
@@ -585,7 +585,7 @@
     padding: 0.75rem 1.75rem;
   }
 
-  .box5 h3 {
+  .climate-stats-section h3 {
     grid-column: 2;
     grid-row: 1;
     justify-self: start;
@@ -596,46 +596,46 @@
     z-index: 1;
   }
 
-  .grid3 {
+  .stats-cards-grid {
     grid-column: 2;
     grid-row: 2 / 5;
     grid-template-rows: auto;
     gap: 1.5rem;
   }
 
-  .grid3 div {
+  .stats-cards-grid div {
     padding: 1.75rem 1.5rem 1.75rem 2rem;
     grid-template-rows: auto auto;
     row-gap: 0.5rem;
   }
 
-  .grid3 div h2 {
+  .stats-cards-grid div h2 {
     font-size: 2.25rem;
   }
 
-  .grid3 div div {
+  .stats-cards-grid div div {
     justify-self: end;
   }
 
-  .grid3 div p {
+  .stats-cards-grid div p {
     font-size: 0.9375rem;
     line-height: 1.4;
   }
 
   /* Stories - tablet */
 
-  .box6 {
+  .stories-section {
     padding: 2rem 4rem 4rem 4rem;
   }
 
-  .box6 h3 {
+  .stories-section h3 {
     margin: 0 0 0 4rem;
     position: relative;
     bottom: -1.125rem;
     z-index: 1;
   }
 
-  .box6 img {
+  .stories-section img {
     width: 90%;
     max-width: 36rem;
     aspect-ratio: 1 / 1;
@@ -644,42 +644,42 @@
     margin: 0;
   }
 
-  .box6 div {
+  .stories-section div {
     padding: 2.5rem 3.5rem;
     margin: -4rem 0 0 4rem;
     position: relative;
     z-index: 1;
   }
 
-  .box6 div h2 {
+  .stories-section div h2 {
     text-align: left;
     font-size: 1.25rem;
     line-height: 1.35;
   }
 
-  .box6 div p {
+  .stories-section div p {
     text-align: left;
     margin: 1.5rem 0 0 0;
   }
 
-  .box6 button {
+  .stories-section button {
     margin: 2rem 0 0 4rem;
     font-size: 1rem;
   }
 
   /* Events - tablet */
 
-  .box7 {
+  .events-mobile-section {
     display: none;
   }
 
-  .box10 {
+  .events-desktop-section {
     display: block;
     padding: 4rem;
     background: #354463;
   }
 
-  .box10 h1 {
+  .events-desktop-section h1 {
     text-align: left;
     font-family: floodstd;
     font-size: 2.75rem;
@@ -691,7 +691,7 @@
     width: 90%;
   }
 
-  .box10 .grid10 {
+  .events-desktop-section .events-desktop-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto auto;
@@ -700,7 +700,7 @@
     align-items: start;
   }
 
-  .box10 .grid10 img {
+  .events-desktop-section .events-desktop-grid img {
     width: 100%;
     height: auto;
     aspect-ratio: 1 / 1;
@@ -708,7 +708,7 @@
     display: block;
   }
 
-  .box10 h3 {
+  .events-desktop-section h3 {
     background: #FFFFFF;
     padding: 0.625rem;
     width: 10rem;
@@ -720,7 +720,7 @@
     color: #354463;
   }
 
-  .box10 h2 {
+  .events-desktop-section h2 {
     text-align: left;
     font-size: 1.5rem;
     font-weight: bold;
@@ -730,7 +730,7 @@
     margin: 0 0 1.25rem 0;
   }
 
-  .box10 p {
+  .events-desktop-section p {
     font-size: 0.9375rem;
     line-height: 1.5;
     color: #FFFFFF;
@@ -738,7 +738,7 @@
     margin: 0 0 2rem 0;
   }
 
-  .box10 button {
+  .events-desktop-section button {
     font-size: 1rem;
     font-weight: bold;
     letter-spacing: 0;
@@ -758,11 +758,11 @@
 
 /* Desktop breakpoint */
 
-@media (min-width: 1024px) {
+@media (min-width: 1080px) {
 
   /* Hero - desktop */
 
-  .box1 {
+  .hero-section {
     background: url('../assets/home/annie-spratt-135307-unsplash.png') center top no-repeat;
     background-size: cover;
     display: flex;
@@ -774,7 +774,7 @@
     padding: 8rem 11% 6rem 11%;
   }
 
-  .box1 h1 {
+  .hero-section h1 {
     position: static;
     top: auto;
     left: auto;
@@ -785,7 +785,7 @@
     margin-top: 1.5rem;
   }
 
-  .box2 {
+  .hero-issue-card {
     position: relative;
     top: auto;
     bottom: auto;
@@ -795,19 +795,19 @@
     height: auto;
   }
 
-  .box2 h2 {
+  .hero-issue-card h2 {
     margin: 0;
     left: 4rem;
     right: auto;
   }
 
-  .box2 p {
+  .hero-issue-card p {
     text-align: left;
     font-size: 2.75rem;
     line-height: 1.15;
   }
 
-  .box2 a {
+  .hero-issue-card a {
     margin: 2.5rem 0 0 0;
     text-align: left;
     font-size: 1rem;
@@ -815,22 +815,22 @@
 
   /* Take action - desktop */
 
-  .box3 h3 {
+  .take-action-section h3 {
     top: -1.25rem;
   }
 
-  .grid1 {
+  .take-action-grid {
     padding: 2.5rem 11% 4.5rem 11%;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-rows: auto;
     gap: 3.5rem;
   }
 
-  .grid1 h2 {
+  .take-action-grid h2 {
     font-size: 1.75rem;
   }
 
-  .grid1 p {
+  .take-action-grid p {
     margin-top: 0.5rem;
     font-size: 1rem;
     line-height: 1.5;
@@ -838,35 +838,35 @@
 
   /* Programs - desktop */
 
-  .box4 {
+  .what-we-do-section {
     padding: 5.5rem 11%;
   }
 
-  .box4 h3 {
+  .what-we-do-section h3 {
     width: 10rem;
     padding: 0.625rem;
     line-height: 1.25rem;
   }
 
-  .box4 h2 {
+  .what-we-do-section h2 {
     text-align: left;
     font-size: 2.75rem;
     line-height: 1.25;
     margin: 2rem 0 5.5rem 0;
   }
 
-  .grid2 {
+  .programs-grid {
     grid-template-rows: auto;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 4rem;
   }
 
-  .grid2 div {
+  .programs-grid div {
     display: block;
     padding: 2rem 2rem 2.5rem 2rem;
   }
 
-  .grid2 div img {
+  .programs-grid div img {
     position: static;
     display: block;
     width: calc(100% + 4rem);
@@ -878,21 +878,21 @@
     left: auto;
   }
 
-  .grid2 div h2 {
+  .programs-grid div h2 {
     margin: 0 0 1rem 0;
     text-align: left;
     font-size: 1.75rem;
     line-height: 1.25;
   }
 
-  .grid2 div p {
+  .programs-grid div p {
     margin: 0 0 2rem 0;
     text-align: left;
     font-size: 1rem;
     line-height: 1.5;
   }
 
-  .grid2 div button {
+  .programs-grid div button {
     margin: 0 auto 0 0;
     width: 10rem;
     padding: 0.75rem 1rem;
@@ -902,7 +902,7 @@
 
   /* Stats - desktop */
 
-  .box5 {
+  .climate-stats-section {
     background: transparent url('../assets/home/did-you-know-background.png') left bottom no-repeat padding-box;
     background-size: cover;
     display: grid;
@@ -915,7 +915,7 @@
     position: relative;
   }
 
-  .box5 h1 {
+  .climate-stats-section h1 {
     grid-column: 1;
     grid-row: 1 / 3;
     font-size: 4rem;
@@ -925,7 +925,7 @@
     margin-top: 2rem;
   }
 
-  .box5 button {
+  .climate-stats-section button {
     grid-column: 1;
     grid-row: 3;
     justify-self: start;
@@ -935,7 +935,7 @@
     font-size: 1.125rem;
   }
 
-  .box5 h3 {
+  .climate-stats-section h3 {
     grid-column: 2;
     grid-row: 1;
     justify-self: start;
@@ -947,7 +947,7 @@
     z-index: 1;
   }
 
-  .grid3 {
+  .stats-cards-grid {
     grid-column: 2;
     grid-row: 2 / 5;
     position: static;
@@ -958,7 +958,7 @@
     gap: 2rem;
   }
 
-  .grid3 div {
+  .stats-cards-grid div {
     padding: 3rem 2.5rem 3rem 3.5rem;
     width: 100%;
     grid-template-columns: 5fr 1fr;
@@ -967,18 +967,18 @@
     row-gap: 0.75rem;
   }
 
-  .grid3 div h2 {
+  .stats-cards-grid div h2 {
     font-size: 2.75rem;
   }
 
-  .grid3 div p {
+  .stats-cards-grid div p {
     font-size: 1.25rem;
     line-height: 1.45;
   }
 
   /* Stories - desktop */
 
-  .box6 {
+  .stories-section {
     padding: 8rem 11%;
     min-height: 0;
     position: relative;
@@ -988,7 +988,7 @@
     align-items: start;
   }
 
-  .box6 h3 {
+  .stories-section h3 {
     grid-column: 2;
     grid-row: 1;
     position: relative;
@@ -1000,7 +1000,7 @@
     z-index: 2;
   }
 
-  .box6 img {
+  .stories-section img {
     grid-column: 2;
     grid-row: 2 / 4;
     position: static;
@@ -1014,7 +1014,7 @@
     z-index: 0;
   }
 
-  .box6 div {
+  .stories-section div {
     grid-column: 1;
     grid-row: 2;
     padding: 4rem;
@@ -1025,18 +1025,18 @@
     z-index: 1;
   }
 
-  .box6 div h2 {
+  .stories-section div h2 {
     text-align: left;
     font-size: 1.75rem;
     line-height: 1.3;
   }
 
-  .box6 div p {
+  .stories-section div p {
     text-align: left;
     margin: 2rem 0 0 0;
   }
 
-  .box6 button {
+  .stories-section button {
     grid-column: 1;
     grid-row: 3;
     justify-self: start;
@@ -1050,24 +1050,24 @@
 
   /* Events - hide mobile, show desktop */
 
-  .box7 {
+  .events-mobile-section {
     display: none;
   }
 
-  .box10 {
+  .events-desktop-section {
     display: block;
     padding: 7rem 11%;
     background: #354463;
   }
 
-  .box10 .grid10 {
+  .events-desktop-section .events-desktop-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto auto;
     gap: 4rem;
   }
 
-  .box10 .grid10 img {
+  .events-desktop-section .events-desktop-grid img {
     width: 100%;
     height: auto;
     aspect-ratio: auto;
@@ -1077,7 +1077,7 @@
     display: block;
   }
 
-  .box10 h1 {
+  .events-desktop-section h1 {
     text-align: left;
     font-family: floodstd;
     font-size: 4rem;
@@ -1089,7 +1089,7 @@
     width: 100%;
   }
 
-  .box10 h3 {
+  .events-desktop-section h3 {
     background: #FFFFFF;
     padding: 0.625rem;
     width: 10rem;
@@ -1101,7 +1101,7 @@
     color: #354463;
   }
 
-  .box10 h2 {
+  .events-desktop-section h2 {
     text-align: left;
     font-size: 2.75rem;
     font-weight: bold;
@@ -1111,7 +1111,7 @@
     margin: 0 0 1.5rem 0;
   }
 
-  .box10 p {
+  .events-desktop-section p {
     font-size: 1.125rem;
     line-height: 1.5;
     color: #FFFFFF;
@@ -1119,7 +1119,7 @@
     margin: 0 0 2rem 0;
   }
 
-  .box10 button {
+  .events-desktop-section button {
     font-size: 1.125rem;
     font-weight: bold;
     letter-spacing: 0;

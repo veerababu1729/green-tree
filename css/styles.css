@@ -18,7 +18,7 @@ body {
   font-family: Helvetica, Arial, sans-serif;
 }
 
-.heading1 a {
+.brand-logo a {
   color: inherit;
   text-decoration: none;
 }
@@ -32,7 +32,7 @@ header {
   background: #FFFFFF;
 }
 
-.header {
+.navbar-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -40,7 +40,7 @@ header {
   padding: 0 0 1.25rem 0;
 }
 
-.heading1 p {
+.brand-logo p {
   font-size: 1.125rem;
   font-weight: bold;
   color: #354463;
@@ -49,14 +49,14 @@ header {
   margin: 0;
 }
 
-.list1 {
+.navbar-links {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
   margin: auto 0;
 }
 
-.list1 a {
+.navbar-links a {
   display: block;
   text-decoration: none;
   font-size: 0.875rem;
@@ -65,15 +65,15 @@ header {
   color: #354463;
 }
 
-.donatebutton {
+.navbar-donate {
   width: 100%;
 }
 
-.donatebutton form {
+.navbar-donate form {
   margin: 0;
 }
 
-.donatebutton button {
+.navbar-donate button {
   width: 100%;
   padding: 0.75rem 1rem;
   border-radius: 100px;
@@ -88,12 +88,12 @@ header {
 
 /* Newsletter section */
 
-.box8 {
+.newsletter-section {
   background-color: #C1F7D5;
   padding: 2rem clamp(1rem, 4vw, 2rem);
 }
 
-.box8 form {
+.newsletter-section form {
   display: grid;
   grid-template-columns: 1fr auto;
   column-gap: clamp(0.375rem, 2vw, 0.75rem);
@@ -101,7 +101,7 @@ header {
   align-items: center;
 }
 
-.box8 form label {
+.newsletter-section form label {
   grid-column: 1 / -1;
   margin-bottom: 0;
   text-align: left;
@@ -111,7 +111,7 @@ header {
   color: #354463;
 }
 
-.box8 form input {
+.newsletter-section form input {
   grid-column: 1;
   width: 100%;
   min-width: 0;
@@ -125,12 +125,12 @@ header {
   color: #354463;
 }
 
-.box8 form input::placeholder {
+.newsletter-section form input::placeholder {
   color: #354463;
   font-weight: 300;
 }
 
-.box8 form button {
+.newsletter-section form button {
   grid-column: 2;
   border: none;
   outline: none;
@@ -147,18 +147,18 @@ header {
 
 /* Footer section */
 
-.box9 {
+.site-footer {
   padding: 4rem 2rem;
 }
 
-.grid4 {
+.footer-columns {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr;
   gap: 3.75rem;
 }
 
-.textbox1 {
+.footer-brand {
   text-align: left;
   font-size: 1.125rem;
   font-weight: bold;
@@ -168,9 +168,9 @@ header {
   width: 6.25rem;
 }
 
-.textbox2,
-.textbox3,
-.textbox4 {
+.footer-contact,
+.footer-social,
+.footer-links {
   margin: 0;
   text-align: left;
   font-size: 0.75rem;
@@ -179,8 +179,8 @@ header {
   color: #354463;
 }
 
-.box9 p,
-.box9 a {
+.site-footer p,
+.site-footer a {
   margin: 0;
   text-align: left;
   font-size: 0.75rem;
@@ -191,21 +191,21 @@ header {
   text-decoration: none;
 }
 
-.textbox3 a,
-.textbox4 a {
+.footer-social a,
+.footer-links a {
   text-decoration: underline;
 }
 
-.textbox2 p:first-child,
-.textbox3 p:first-child,
-.textbox4 p:first-child {
+.footer-contact p:first-child,
+.footer-social p:first-child,
+.footer-links p:first-child {
   font-size: 0.6875rem;
   font-weight: 400;
   letter-spacing: 0.028rem;
   margin-bottom: 0.25rem;
 }
 
-.textbox5 {
+.footer-tagline {
   text-align: right;
   font-family: floodstd;
   font-size: 2.75rem;
@@ -226,45 +226,45 @@ header {
     padding: 1.125rem 3rem;
   }
 
-  .header {
+  .navbar-top {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.625rem;
     padding: 0;
   }
 
-  .heading1 p {
+  .brand-logo p {
     width: 10rem;
     font-size: 1.375rem;
     line-height: 1.15;
   }
 
-  .list1 {
+  .navbar-links {
     flex-direction: row;
     gap: 2.5rem;
     margin: 0;
   }
 
-  .list1 a {
+  .navbar-links a {
     display: inline-block;
   }
 
-  .donatebutton {
+  .navbar-donate {
     width: auto;
   }
 
-  .donatebutton button {
+  .navbar-donate button {
     width: 10rem;
     padding: 0.75rem 1.25rem;
     font-size: 1rem;
     white-space: nowrap;
   }
 
-  .box8 {
+  .newsletter-section {
     padding: 3.5rem 4rem;
   }
 
-  .box8 form {
+  .newsletter-section form {
     display: grid;
     grid-template-columns: 1fr auto;
     column-gap: 2rem;
@@ -272,14 +272,14 @@ header {
     align-items: center;
   }
 
-  .box8 form label {
+  .newsletter-section form label {
     grid-column: 1 / -1;
     font-size: 1.375rem;
     max-width: 28rem;
     margin-bottom: 0;
   }
 
-  .box8 form input {
+  .newsletter-section form input {
     grid-column: 1;
     width: 100%;
     padding: 0.875rem 1.5rem;
@@ -287,13 +287,13 @@ header {
     font-size: 0.9375rem;
   }
 
-  .box8 form button {
+  .newsletter-section form button {
     grid-column: 2;
     padding: 0.875rem 2.5rem;
     border-radius: 25px;
   }
 
-  .box9 {
+  .site-footer {
     padding: 4rem;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -303,33 +303,33 @@ header {
     align-items: start;
   }
 
-  .grid4 {
+  .footer-columns {
     display: contents;
   }
 
-  .textbox1 {
+  .footer-brand {
     grid-column: 1;
     grid-row: 1;
     font-size: 1.125rem;
     width: 8rem;
   }
 
-  .textbox2 {
+  .footer-contact {
     grid-column: 2;
     grid-row: 1;
   }
 
-  .textbox3 {
+  .footer-social {
     grid-column: 3;
     grid-row: 1;
   }
 
-  .textbox4 {
+  .footer-links {
     grid-column: 2;
     grid-row: 2;
   }
 
-  .textbox5 {
+  .footer-tagline {
     grid-column: 3;
     grid-row: 2;
     text-align: left;
@@ -342,14 +342,14 @@ header {
 
 /* Desktop - header, newsletter and footer */
 
-@media (min-width: 1024px) {
+@media (min-width: 1080px) {
 
   header {
     padding: 2.25rem 11%;
     gap: 3.5rem;
   }
 
-  .header {
+  .navbar-top {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
@@ -358,46 +358,46 @@ header {
     flex: 1;
   }
 
-  .heading1 p {
+  .brand-logo p {
     width: 10rem;
     font-size: 1.375rem;
     line-height: 1.2;
   }
 
-  .list1 {
+  .navbar-links {
     gap: 4rem;
   }
 
-  .list1 a {
+  .navbar-links a {
     font-size: 1rem;
     white-space: nowrap;
   }
 
-  .donatebutton button {
+  .navbar-donate button {
     width: 10rem;
     padding: 0.75rem 1rem;
     font-size: 1.125rem;
   }
 
-  .box8 {
+  .newsletter-section {
     padding: 4rem 11%;
   }
 
-  .box8 form {
+  .newsletter-section form {
     display: grid;
     grid-template-columns: 1.5fr 1.3fr auto;
     column-gap: clamp(0.75rem, 1.5vw, 1.5rem);
     row-gap: 0;
   }
 
-  .box8 form label {
+  .newsletter-section form label {
     grid-column: auto;
     font-size: clamp(1.375rem, 1.7vw, 1.75rem);
     max-width: none;
     margin-bottom: 0;
   }
 
-  .box8 form input {
+  .newsletter-section form input {
     grid-column: auto;
     width: 100%;
     min-width: 0;
@@ -407,7 +407,7 @@ header {
     font-size: clamp(0.875rem, 1vw, 1rem);
   }
 
-  .box8 form button {
+  .newsletter-section form button {
     grid-column: auto;
     margin: auto 0;
     padding: 0.875rem clamp(1.25rem, 2vw, 2.25rem);
@@ -415,7 +415,7 @@ header {
     font-size: clamp(0.9375rem, 1.1vw, 1.125rem);
   }
 
-  .box9 {
+  .site-footer {
     padding: 4rem 11%;
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
@@ -423,42 +423,42 @@ header {
     align-items: start;
   }
 
-  .grid4 {
+  .footer-columns {
     display: contents;
   }
 
-  .textbox1 {
+  .footer-brand {
     grid-column: auto;
     grid-row: auto;
     font-size: 1.375rem;
     width: auto;
   }
 
-  .textbox2,
-  .textbox3,
-  .textbox4,
-  .textbox5 {
+  .footer-contact,
+  .footer-social,
+  .footer-links,
+  .footer-tagline {
     grid-column: auto;
     grid-row: auto;
   }
 
-  .box9 p,
-  .box9 a,
-  .textbox3 a,
-  .textbox4 a {
+  .site-footer p,
+  .site-footer a,
+  .footer-social a,
+  .footer-links a {
     font-size: 0.875rem;
     text-decoration: none;
   }
 
-  .textbox2 p:first-child,
-  .textbox3 p:first-child,
-  .textbox4 p:first-child {
+  .footer-contact p:first-child,
+  .footer-social p:first-child,
+  .footer-links p:first-child {
     border-bottom: 1px solid #354463;
     padding-bottom: 5px;
     margin: 0 0 10px 0;
   }
 
-  .textbox5 {
+  .footer-tagline {
     text-align: left;
     font-size: 2.75rem;
     line-height: 1.1;
@@ -466,13 +466,13 @@ header {
   }
 
   /* Change "LEARN MORE" to "LINKS" only on desktop */
-  .links-heading {
+  .footer-links-heading {
     font-size: 0 !important;
     line-height: 0;
     display: block;
   }
 
-  .links-heading::before {
+  .footer-links-heading::before {
     content: "LINKS";
     display: block;
     font-size: 0.6875rem;

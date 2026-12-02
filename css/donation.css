@@ -1,7 +1,7 @@
 /* Donation page — mobile first */
 
 /* ===== NAVBAR ===== */
-.heading1 {
+.donation-brand-title {
     text-align: center;
     font-size: 1.125rem;
     font-weight: bold;
@@ -11,13 +11,13 @@
     width: 7.875rem;
 }
 
-.heading1 a {
+.donation-brand-title a {
     color: inherit;
     text-decoration: none;
 }
 
-/* ===== HERO (box1) — full background image ===== */
-.box1 {
+/* ===== HERO (donation-hero-section) — full background image ===== */
+.donation-hero-section {
     background: #354463 url('../assets/donation/annie-spratt-427340-unsplash.png') center center no-repeat;
     background-size: cover;
     padding: 2rem 1.25rem 3rem;
@@ -26,7 +26,7 @@
 }
 
 /* ===== "GIVE HOPE..." heading (mobile: stacked above form) ===== */
-.heading2 {
+.donation-hero-tagline {
     font-family: floodstd, serif;
     font-size: 1.75rem;
     font-weight: normal;
@@ -100,35 +100,35 @@ select option {
 /* ===== INLINE FIELD GROUPS ===== */
 
 /* First Name / Last Name side by side */
-.name-row {
+.donor-name-fields {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0 1rem;
 }
 
 /* City / State / Zip side by side */
-.city-row {
+.donor-location-fields {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
     gap: 0 0.75rem;
 }
 
 /* Expiration date + Security code */
-.payment-row {
+.payment-security-fields {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     gap: 0 0.75rem;
     align-items: end;
 }
 
-.exp-inputs {
+.card-expiration-inputs {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0 0.5rem;
 }
 
 /* ===== CONFIRM TEXT ===== */
-.desc {
+.donation-confirmation-text {
     font-size: 1.125rem;
     font-weight: bold;
     color: #FFFFFF;
@@ -137,7 +137,7 @@ select option {
 }
 
 /* ===== FORM ACTIONS (button + Go back link) ===== */
-.form-actions {
+.donation-form-actions {
     display: flex;
     flex-direction: column;
     margin-top: 1.5rem;
@@ -175,22 +175,22 @@ form a {
 TABLET  (768px)
 -------------------- */
 @media (min-width: 768px) {
-    .heading1 {
+    .donation-brand-title {
         font-size: 1.375rem;
         width: 10rem;
         margin: 1.5rem auto;
     }
 
-    .heading2 {
+    .donation-hero-tagline {
         font-size: 3rem;
         padding: 2rem 1.5rem;
     }
 
-    .mobile-break {
+    .mobile-line-break {
         display: none;
     }
 
-    .box1 {
+    .donation-hero-section {
         padding: 3rem 4.5rem 4rem;
     }
 
@@ -204,12 +204,12 @@ TABLET  (768px)
         margin-bottom: 1.5rem;
     }
 
-    .desc {
+    .donation-confirmation-text {
         font-size: 1.375rem;
         margin-top: 2rem;
     }
 
-    .form-actions {
+    .donation-form-actions {
         flex-direction: row-reverse;
         justify-content: space-between;
         align-items: center;
@@ -233,18 +233,18 @@ TABLET  (768px)
 }
 
 /* ===========================
-   DESKTOP  (1024px)
+   DESKTOP  (1080px)
    =========================== */
-@media (min-width: 1024px) {
+@media (min-width: 1080px) {
 
-    .heading1 {
+    .donation-brand-title {
         font-size: 1.75rem;
         width: 12.5rem;
         margin: 1.5rem auto;
     }
 
     /* Full-page background covers entire box1 */
-    .box1 {
+    .donation-hero-section {
         min-height: 100vh;
         padding: 4rem 11%;
         display: flex;
@@ -285,7 +285,7 @@ TABLET  (768px)
         opacity: 0.25;
     }
 
-    .desc {
+    .donation-confirmation-text {
         font-size: 1.375rem;
         width: 85%;
         margin-top: 2rem;
@@ -299,7 +299,7 @@ TABLET  (768px)
     }
 
     /* Heading: right side, top-aligned with form card */
-    .heading2 {
+    .donation-hero-tagline {
         order: 0;
         flex: 1;
         font-size: 4.5rem;

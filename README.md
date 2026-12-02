@@ -12,7 +12,7 @@ A responsive, mobile-first nonprofit website for The Green Trees Initiative, foc
 
 - HTML5 and CSS3 (plus lightweight vanilla JavaScript in `about.html` for the timeline carousel)
 - Flexbox and CSS Grid for page layouts
-- Mobile-first responsive design (`< 768px` mobile → `768px` tablet → `1024px` desktop)
+- Mobile-first responsive design (`< 768px` mobile → `768px` tablet → `1080px` desktop)
 - Custom display font: `FloodStd` (`assets/font/FloodStd.otf` via `@font-face`), Helvetica / Arial for body text
 
 ## Project Structure
@@ -23,7 +23,7 @@ green-tree/
 ├── about.html
 ├── donation.html
 ├── css/
-│   ├── styles.css     (shared base reset, @font-face, header, newsletter .box8, footer .box9)
+│   ├── styles.css     (shared base reset, @font-face, header, newsletter .newsletter-section, footer .site-footer)
 │   ├── home.css       (layout and responsive rules for home page)
 │   ├── about.css      (layout and responsive rules for about us page)
 │   └── donation.css   (layout and responsive rules for donation page)
@@ -38,7 +38,7 @@ green-tree/
 
 ## CSS Guidelines Followed
 
-- Mobile-first workflow: base mobile styles, then `@media (min-width: 768px)` (tablet), then `@media (min-width: 1024px)` (desktop)
+- Mobile-first workflow: base mobile styles, then `@media (min-width: 768px)` (tablet), then `@media (min-width: 1080px)` (desktop)
 - Shared styles (`styles.css`) separated from per-page structural styles (`home.css`, `about.css`, `donation.css`)
 - Flexbox and CSS Grid used throughout; `position: absolute` kept only for overlapping elements
 - Responsive typography using `rem` (with `clamp()` scaling on the newsletter section)
