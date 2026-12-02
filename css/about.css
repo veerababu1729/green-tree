@@ -1,5 +1,5 @@
 /* 
-   about.css  —  Mobile-first (base) → tablet (48rem) → desktop (64rem)
+   about.css  —  Mobile-first (base) → tablet (768px) → desktop (1024px)
    Shared header, newsletter, and footer live in styles.css.*/
 
 /* ---- HERO SECTION ---- */
@@ -371,10 +371,10 @@
 }
 
 /* ============================================================
-   TABLET  ≥ 48rem (768px)
+   TABLET  ≥ 768px
    ============================================================ */
 
-@media (min-width: 48rem) {
+@media (min-width: 768px) {
 
   /* Hero */
 
@@ -573,10 +573,10 @@
 }
 
 /* ============================================================
-   DESKTOP  ≥ 64rem (1024px)
+   DESKTOP  ≥ 1024px
    ============================================================ */
 
-@media (min-width: 64rem) {
+@media (min-width: 1024px) {
 
   /* Hero */
 

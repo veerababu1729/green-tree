@@ -172,9 +172,9 @@ form a {
 
 
 /* --------------
-TABLET  (48rem = 768px) 
+TABLET  (768px)
 -------------------- */
-@media (min-width: 48rem) {
+@media (min-width: 768px) {
     .heading1 {
         font-size: 1.375rem;
         width: 10rem;
@@ -233,9 +233,9 @@ TABLET  (48rem = 768px)
 }
 
 /* ===========================
-   DESKTOP  (64rem = 1024px)
+   DESKTOP  (1024px)
    =========================== */
-@media (min-width: 64rem) {
+@media (min-width: 1024px) {
 
     .heading1 {
         font-size: 1.75rem;

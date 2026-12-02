@@ -12,7 +12,7 @@ A responsive, mobile-first nonprofit website for The Green Trees Initiative, foc
 
 - HTML5 and CSS3 (plus lightweight vanilla JavaScript in `about.html` for the timeline carousel)
 - Flexbox and CSS Grid for page layouts
-- Mobile-first responsive design (`< 768px` mobile → `48rem` / `768px` tablet → `64rem` / `1024px` desktop)
+- Mobile-first responsive design (`< 768px` mobile → `768px` tablet → `1024px` desktop)
 - Custom display font: `FloodStd` (`assets/font/FloodStd.otf` via `@font-face`), Helvetica / Arial for body text
 
 ## Project Structure
@@ -38,7 +38,7 @@ green-tree/
 
 ## CSS Guidelines Followed
 
-- Mobile-first workflow: base mobile styles, then `@media (min-width: 48rem)` (tablet), then `@media (min-width: 64rem)` (desktop)
+- Mobile-first workflow: base mobile styles, then `@media (min-width: 768px)` (tablet), then `@media (min-width: 1024px)` (desktop)
 - Shared styles (`styles.css`) separated from per-page structural styles (`home.css`, `about.css`, `donation.css`)
 - Flexbox and CSS Grid used throughout; `position: absolute` kept only for overlapping elements
 - Responsive typography using `rem` (with `clamp()` scaling on the newsletter section)
